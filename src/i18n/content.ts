@@ -379,6 +379,15 @@ export const content: Record<'es' | 'en', Content> = {
     ],
     projects: [
       {
+        title: 'EmDash Demo',
+        img: '/gallery/emdash-sis.webp',
+        link: 'https://emdash-demo.osdc.cloud/',
+        tech: ['Astro', 'EmDash CMS', 'Cloudflare', 'GSAP', 'ScrollTrigger', 'Lenis', 'React', 'Tailwind CSS'],
+        desc: 'Landing page demo de un curso en línea ("Pauta") para mostrar Cloudflare como CMS con EmDash y animaciones con GSAP. Sin funcionalidad real; el contenido es de muestra. Repositorio privado.',
+        modal:
+          'Landing page de demostración para un curso ficticio de diseño web, construida con Astro 7 renderizado en servidor sobre Cloudflare y EmDash como CMS, de modo que el cliente edita los campos acordados desde un panel de administración. Su objetivo es mostrar la integración de Cloudflare como CMS y el uso de animaciones con GSAP y ScrollTrigger, junto con scroll suave con Lenis y estilos con Tailwind CSS. No tiene funcionalidad real: nombres, precios, fechas y contacto son datos de muestra. Repositorio privado; el enlace lleva al sitio desplegado.',
+      },
+      {
         title: 'Lumina',
         img: '/gallery/lumina.webp',
         code: 'https://github.com/Omar-Diego/Lumina',
@@ -466,6 +475,15 @@ export const content: Record<'es' | 'en', Content> = {
     ],
     experience: [
       {
+        title: 'Intern TI — Soporte de Usuario de IT',
+        role: 'AUMOVIO R&D',
+        date: '10/2026 – Presente',
+        location: 'Querétaro — Presencial',
+        description:
+          'Brindo soporte directo a usuarios y resuelvo tickets mediante plataformas como BMC en entornos empresariales. Administro cuentas y accesos con Active Directory, realizo el inventariado de equipo y el acomodo y mantenimiento de inventarios, y optimizo scripts de automatización.',
+        tech: ['Soporte IT', 'BMC', 'Active Directory', 'Inventariado', 'Scripts de automatización'],
+      },
+      {
         title: 'Tech Lead (Proyecto por contrato)',
         role: 'Latin Link Blockchain',
         date: '07/09/2026 – 12/09/2026',
@@ -482,14 +500,6 @@ export const content: Record<'es' | 'en', Content> = {
         description:
           'Orquesté la administración de servidores VPS y cPanel, incluyendo la gestión integral de respaldos y la administración de dominios (DonDominio, DonWeb). Implementé protocolos de seguridad de correo (SPF, DKIM, DMARC), monitoreé la reputación de IP (RBLs) y gestioné certificados SSL/TLS. Supervisé flujos de trabajo en GitHub (Pull Requests, merges) y coordiné despliegues continuos (CI/CD) en Vercel. Integré y monitoreé el consumo de servicios Web3 y APIs como OpenOcean, Reown, CoinMarketCap, Zerion y Upstash. Analicé el tráfico web, creé filtros personalizados y realicé el seguimiento de KPIs de conversión utilizando Google Analytics 4 (GA4) y PostHog. Monitoreé y optimicé la operación de nodos en las redes blockchain Songbird y Flare. Elaboré informes técnicos detallados y resolví incidencias críticas en sistemas y servicios.',
         tech: ['VPS', 'cPanel', 'SPF/DKIM/DMARC', 'SSL/TLS', 'GitHub', 'CI/CD', 'Vercel', 'Web3', 'GA4', 'PostHog'],
-      },
-      {
-        title: 'Ayudante de Carpintería y Montaje de Muebles',
-        role: 'Miguel Diego, Organizador de Espacios',
-        date: '2022 – 2024',
-        location: 'Querétaro, México',
-        description: 'Desarrollé hojas de despiece y generé renderizados de modelos 3D para presentaciones a clientes.',
-        tech: ['Modelado 3D', 'Renderizado', 'Hojas de despiece'],
       },
     ],
     credlyProfile,
@@ -532,6 +542,15 @@ export const content: Record<'es' | 'en', Content> = {
       'Organization & responsibility',
     ],
     projects: [
+      {
+        title: 'EmDash Demo',
+        img: '/gallery/emdash-sis.webp',
+        link: 'https://emdash-demo.osdc.cloud/',
+        tech: ['Astro', 'EmDash CMS', 'Cloudflare', 'GSAP', 'ScrollTrigger', 'Lenis', 'React', 'Tailwind CSS'],
+        desc: 'Demo landing page for an online course ("Pauta") showcasing Cloudflare as a CMS through EmDash, with GSAP animations. No real functionality; content is sample data. Private repository.',
+        modal:
+          "Demo landing page for a fictional web design course, built with server-rendered Astro 7 on Cloudflare and EmDash as the CMS, so the client edits the agreed fields from an admin panel. Its purpose is to showcase Cloudflare as a CMS and GSAP/ScrollTrigger animations, along with smooth scrolling via Lenis and Tailwind CSS styling. It has no real functionality: names, prices, dates, and contact details are sample data. Private repository; the link goes to the deployed site.",
+      },
       {
         title: 'Lumina',
         img: '/gallery/lumina.webp',
@@ -620,6 +639,15 @@ export const content: Record<'es' | 'en', Content> = {
     ],
     experience: [
       {
+        title: 'IT Intern — User Support',
+        role: 'AUMOVIO R&D',
+        date: '10/2026 – Present',
+        location: 'Querétaro — On-site',
+        description:
+          'Provide direct user support and resolve tickets through platforms such as BMC in enterprise environments. Manage accounts and access with Active Directory, perform equipment inventory plus inventory organization and upkeep, and optimize automation scripts.',
+        tech: ['IT Support', 'BMC', 'Active Directory', 'Inventory', 'Automation Scripts'],
+      },
+      {
         title: 'Tech Lead (Contract Project)',
         role: 'Latin Link Blockchain',
         date: '09/07/2026 – 09/12/2026',
@@ -636,14 +664,6 @@ export const content: Record<'es' | 'en', Content> = {
         description:
           'Orchestrated the administration of VPS and cPanel servers, including comprehensive backup management and domain administration (DonDominio, DonWeb). Implemented email security protocols (SPF, DKIM, DMARC), monitored IP reputation (RBLs), and managed SSL/TLS certificates. Oversaw GitHub workflows (Pull Requests, merges) and coordinated continuous deployments (CI/CD) on Vercel. Integrated and monitored the consumption of Web3 services and APIs such as OpenOcean, Reown, CoinMarketCap, Zerion, and Upstash. Analyzed web traffic, built custom filters, and tracked conversion KPIs using Google Analytics 4 (GA4) and PostHog. Monitored and optimized node operation on the Songbird and Flare blockchain networks. Produced detailed technical reports and resolved critical system and service incidents.',
         tech: ['VPS', 'cPanel', 'SPF/DKIM/DMARC', 'SSL/TLS', 'GitHub', 'CI/CD', 'Vercel', 'Web3', 'GA4', 'PostHog'],
-      },
-      {
-        title: 'Carpentry & Furniture Assembly Assistant',
-        role: 'Miguel Diego, Organizador de Espacios',
-        date: '2022 – 2024',
-        location: 'Querétaro, Mexico',
-        description: 'Developed cut lists and produced 3D model renderings for client presentations.',
-        tech: ['3D Modeling', 'Rendering', 'Cut Lists'],
       },
     ],
     credlyProfile,
