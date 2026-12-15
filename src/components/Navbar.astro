@@ -19,7 +19,7 @@ const links = [
 
 const otherLang = lang === 'es' ? 'en' : 'es';
 const pathname = Astro.url.pathname;
-const basePath = pathname.startsWith('/en') ? pathname.replace(/^\/en/, '') || '/' : pathname;
+const basePath = /^\/es(\/|$)/.test(pathname) ? pathname.replace(/^\/es/, '') || '/' : pathname;
 const otherLangHref = localizePath(otherLang, basePath);
 ---
 
@@ -149,13 +149,6 @@ const otherLangHref = localizePath(otherLang, basePath);
     const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
     root.setAttribute('data-theme', next);
     localStorage.setItem('theme', next);
-  });
-
-  document.querySelectorAll('.lang-toggle-btn').forEach((el) => {
-    el.addEventListener('click', () => {
-      const lang = el.getAttribute('data-lang');
-      if (lang) document.cookie = `pf_lang=${lang}; path=/; max-age=31536000; samesite=lax`;
-    });
   });
 
   const sectionNav = document.getElementById('section-nav');

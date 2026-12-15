@@ -5,15 +5,12 @@ import vercel from '@astrojs/vercel';
 
 // https://astro.build/config
 export default defineConfig({
-  // Pages are rendered on demand (per request) on Vercel. This is what makes
-  // src/middleware.ts actually run in front of every page load, so it can
-  // read the visitor's country (x-vercel-ip-country) and redirect to /en
-  // before the page renders. Pages have no data fetching, so this stays fast.
+  // Pages are rendered on demand on Vercel so src/middleware.ts can redirect legacy /en/* links.
   output: 'server',
   adapter: vercel(),
   i18n: {
-    locales: ['es', 'en'],
-    defaultLocale: 'es',
+    locales: ['en', 'es'],
+    defaultLocale: 'en',
     routing: {
       prefixDefaultLocale: false,
     },

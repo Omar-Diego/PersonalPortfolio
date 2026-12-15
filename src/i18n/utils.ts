@@ -3,7 +3,7 @@ import { ui, defaultLang } from './ui';
 export type Lang = keyof typeof ui;
 
 export function getLang(astroCurrentLocale: string | undefined): Lang {
-  return astroCurrentLocale === 'en' ? 'en' : defaultLang;
+  return astroCurrentLocale === 'es' ? 'es' : defaultLang;
 }
 
 export function useTranslations(lang: Lang) {
@@ -12,8 +12,8 @@ export function useTranslations(lang: Lang) {
   };
 }
 
-/** Prefixes a root-relative path with /en for the English locale. */
+/** Prefixes a root-relative path with /es for the Spanish locale. */
 export function localizePath(lang: Lang, path: string): string {
   if (lang === defaultLang) return path;
-  return path === '/' ? '/en/' : `/en${path}`;
+  return path === '/' ? '/es/' : `/es${path}`;
 }
