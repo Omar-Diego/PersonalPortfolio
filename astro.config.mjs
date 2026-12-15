@@ -5,7 +5,6 @@ import vercel from '@astrojs/vercel';
 
 // https://astro.build/config
 export default defineConfig({
-  // Pages are rendered on demand on Vercel so src/middleware.ts can redirect legacy /en/* links.
   output: 'server',
   adapter: vercel(),
   i18n: {
@@ -14,6 +13,13 @@ export default defineConfig({
     routing: {
       prefixDefaultLocale: false,
     },
+  },
+  redirects: {
+    '/en': '/',
+    '/en/': '/',
+    '/en/gallery': '/gallery',
+    '/en/privacy': '/privacy',
+    '/en/legal-notice': '/legal-notice',
   },
   integrations: [icon()],
 });
